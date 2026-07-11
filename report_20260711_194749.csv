@@ -1,0 +1,4 @@
+timestamp,server,cpu_usage,memory_usage,uptime,requests_per_sec
+2026-07-11 19:47:49,prod-server-01,72,65,99.9,1250
+2026-07-11 19:47:49,prod-server-02,45,80,98.7,980
+2026-07-11 19:47:49,staging-server-01,30,40,100.0,200
